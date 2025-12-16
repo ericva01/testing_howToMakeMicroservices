@@ -1,0 +1,4 @@
+rootProject.name = 'Restaurant'
+include("order")
+include("customer")
+include("payment")
